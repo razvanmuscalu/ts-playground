@@ -56,7 +56,7 @@ tidiness. Two deliberate, non-standard choices:
   *Everything later — `this`, closures, the event loop — is a footnote to this
   picture. Established before it's needed.*
 
-- [ ] **1.2 Primitives vs objects**
+- [x] **1.2 Primitives vs objects** — done (`src/01-foundations/02-primitives/`)
   - The seven primitives; everything else is an object
   - Copy-by-value vs copy-by-reference
   - Why `[1,2] === [1,2]` is `false`

@@ -64,7 +64,7 @@ tidiness. Two deliberate, non-standard choices:
   - `const` protects the binding, not the value
   *TS: structural ("duck") typing — why TS compares shape, not identity.*
 
-- [ ] **1.3 Coercion and the footguns**
+- [x] **1.3 Coercion and the footguns** — done (`src/01-foundations/03-coercion/`)
   - `==` vs `===`, and the coercion table nobody memorises
   - Truthy/falsy: the exact falsy list
   - `null` vs `undefined` — two kinds of nothing, and when each shows up
@@ -253,5 +253,5 @@ is solid.
 
 ## Progress
 
-Arc 0 complete. Arc 1 in progress: 1.1 done. Next up: **1.2 Primitives vs
-objects**.
+Arc 0 complete. Arc 1 in progress: 1.1, 1.2, 1.3 done. Next up: **1.4 Objects
+and arrays in practice**.

@@ -73,7 +73,7 @@ tidiness. Two deliberate, non-standard choices:
   *TS: `strictNullChecks`, literal types, and which of these TS catches vs
   silently permits.*
 
-- [ ] **1.4 Objects and arrays in practice**
+- [x] **1.4 Objects and arrays in practice** — done (`src/01-foundations/04-objects-arrays/`)
   - Literals, dot vs bracket access, dynamic keys
   - Spread and rest
   - Destructuring: defaults, renaming, nested, in parameters
@@ -253,5 +253,4 @@ is solid.
 
 ## Progress
 
-Arc 0 complete. Arc 1 in progress: 1.1, 1.2, 1.3 done. Next up: **1.4 Objects
-and arrays in practice**.
+Arc 0 and Arc 1 complete. Next up: **2.1 Functions as values**.

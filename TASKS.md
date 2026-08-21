@@ -48,7 +48,7 @@ tidiness. Two deliberate, non-standard choices:
 
 ## Arc 1 — Foundations: what a value is
 
-- [ ] **1.1 The runtime mental model**
+- [x] **1.1 The runtime mental model** — done (`src/01-foundations/01-runtime-model/`)
   - Engine, call stack, heap, single thread
   - Watching the call stack grow and unwind
   - Stack overflow, on purpose
@@ -253,4 +253,5 @@ is solid.
 
 ## Progress
 
-Arc 0 complete. Next up: **1.1 The runtime mental model**.
+Arc 0 complete. Arc 1 in progress: 1.1 done. Next up: **1.2 Primitives vs
+objects**.

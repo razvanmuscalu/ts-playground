@@ -1,0 +1,16 @@
+{
+  "name": "ts-playground",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "A worked-example curriculum for JavaScript and TypeScript core concepts. See TASKS.md.",
+  "scripts": {
+    "check": "tsc --noEmit",
+    "hello": "tsx src/00-setup/01-hello.ts"
+  },
+  "devDependencies": {
+    "@types/node": "^26.2.0",
+    "tsx": "^4.23.12",
+    "typescript": "^7.0.2"
+  }
+}

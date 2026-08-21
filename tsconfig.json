@@ -1,0 +1,153 @@
+{
+  // tsconfig.json supports comments (it's JSONC, not strict JSON).
+  //
+  // This file is deliberately over-commented. Unit 0.1 of TASKS.md is "what
+  // does strict actually turn on?" -- this file is the answer to that question.
+
+  "compilerOptions": {
+    // ---------------------------------------------------------------------
+    // OUTPUT TARGET
+    // ---------------------------------------------------------------------
+
+    // What JS syntax level to compile down to. Node 24 supports everything
+    // modern, so we compile down to nothing -- no transpilation, no polyfills.
+    // Lower this (e.g. "es2015") and TS starts rewriting your async/await into
+    // state machines. Worth seeing once, later, in Arc 4.
+    "target": "esnext",
+
+    // Which built-in APIs TS believes exist. "esnext" gives us Promise, Map,
+    // Set, Array.prototype.at, structuredClone, etc.
+    "lib": ["esnext"],
+
+    // Load Node's type definitions (@types/node), so `process`, `setTimeout`,
+    // `Buffer`, `node:fs` etc. are typed.
+    "types": ["node"],
+
+    // ---------------------------------------------------------------------
+    // MODULES
+    // ---------------------------------------------------------------------
+
+    // "nodenext" means: behave exactly like real Node ESM.
+    //
+    // The consequence you will notice immediately: relative imports need a
+    // `.js` extension, even though the file on disk is `.ts`.
+    //
+    //     import { greet } from "./greet.js"   // <- correct
+    //     import { greet } from "./greet"      // <- error
+    //
+    // This looks insane. It isn't: TS never rewrites import paths, so the path
+    // you write is the path that exists *after* compilation -- and after
+    // compilation, greet.ts is greet.js. Unit 4.0 covers this properly.
+    //
+    // We picked this over the friendlier "bundler" mode on purpose: this is
+    // how real Node behaves, and hiding that would mean re-learning it later.
+    "module": "nodenext",
+    "moduleResolution": "nodenext",
+
+    // Allow `import data from "./x.json"`.
+    "resolveJsonModule": true,
+
+    // Forbid TS syntax that can't be erased by a simple type-stripper --
+    // i.e. `import x from` / `export =` ambiguity. Makes the emitted JS
+    // predictable and matches what tsx and Node's native type-stripping do.
+    "verbatimModuleSyntax": true,
+
+    // ---------------------------------------------------------------------
+    // STRICT MODE -- the eight flags `"strict": true` turns on
+    // ---------------------------------------------------------------------
+    //
+    // Setting `strict: true` is shorthand for all eight of the following.
+    // They're written out explicitly here so you can see what you're getting.
+    // In a real project you would just write `"strict": true`.
+
+    // 1. No implicit `any`. If TS can't infer a parameter's type, it errors
+    //    instead of silently giving up and letting anything through.
+    "noImplicitAny": true,
+
+    // 2. null and undefined are not assignable to other types. This is the
+    //    single most valuable flag in the language -- it turns "cannot read
+    //    property of undefined" from a runtime crash into a compile error.
+    "strictNullChecks": true,
+
+    // 3. Function parameter types are checked contravariantly (the
+    //    mathematically correct direction). Prevents a class of unsound
+    //    callback bugs. Note: does NOT apply to method shorthand syntax,
+    //    for legacy reasons.
+    "strictFunctionTypes": true,
+
+    // 4. `.call`, `.apply` and `.bind` are type-checked against the function's
+    //    real signature instead of accepting anything. Relevant in unit 2.4.
+    "strictBindCallApply": true,
+
+    // 5. Class fields must be assigned in the constructor (or marked optional,
+    //    or `!`-asserted). Catches half-initialised objects.
+    "strictPropertyInitialization": true,
+
+    // 6. `this` is typed instead of being an implicit `any`. Directly relevant
+    //    to unit 2.4, where losing `this` is the whole lesson.
+    "noImplicitThis": true,
+
+    // 7. `catch (e)` gives you `unknown`, not `any` -- because anything can be
+    //    thrown in JS, including a string, or null. Unit 3.4 is largely about
+    //    living with this flag.
+    "useUnknownInCatchVariables": true,
+
+    // 8. Emitted files get "use strict" at the top. Mostly historical now,
+    //    since ES modules are always in strict mode anyway.
+    "alwaysStrict": true,
+
+    // ---------------------------------------------------------------------
+    // BEYOND STRICT -- not included in `strict: true`, but worth having
+    // ---------------------------------------------------------------------
+
+    // Indexing an array or a Record gives you `T | undefined` rather than `T`.
+    //
+    //     const first = arr[0]   // string | undefined, not string
+    //
+    // Correct: `arr[999]` really is undefined at runtime, and TS lying about
+    // that is how you get crashes. It's the flag people most often disable out
+    // of irritation. We keep it on -- being forced to handle the empty case is
+    // the point.
+    "noUncheckedIndexedAccess": true,
+
+    // Distinguishes "property absent" from "property present and undefined".
+    // Without it, `{ a?: number }` silently accepts `{ a: undefined }`.
+    "exactOptionalPropertyTypes": true,
+
+    // Overriding a base-class method requires the `override` keyword, so
+    // renaming the base method breaks loudly instead of silently orphaning
+    // the subclass version. Relevant in unit 2.5.
+    "noImplicitOverride": true,
+
+    // A `case` that falls through to the next one must be deliberate.
+    "noFallthroughCasesInSwitch": true,
+
+    // Every code path in a function that declares a return type must return.
+    "noImplicitReturns": true,
+
+    // NOT enabled: noUnusedLocals / noUnusedParameters.
+    //
+    // They're good flags for production code, but this repo is full of
+    // teaching examples that deliberately declare a value just to look at it.
+    // Errors about unused variables would be pure noise here.
+
+    // ---------------------------------------------------------------------
+    // ERGONOMICS
+    // ---------------------------------------------------------------------
+
+    // We never emit JS -- tsx transpiles on the fly at run time, and `tsc` is
+    // only ever used as a type-checker (`npm run check`).
+    "noEmit": true,
+
+    // Filenames are case-sensitive, matching Linux/CI even on macOS/Windows.
+    "forceConsistentCasingInFileNames": true,
+
+    // Speeds up checking by trusting .d.ts files in node_modules.
+    "skipLibCheck": true,
+
+    // Where our source lives.
+    "rootDir": "src"
+  },
+
+  "include": ["src/**/*.ts"]
+}

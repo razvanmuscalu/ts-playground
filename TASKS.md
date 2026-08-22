@@ -100,7 +100,7 @@ tidiness. Two deliberate, non-standard choices:
   - Shadowing
   *Prerequisite for closures. Short but load-bearing.*
 
-- [ ] **2.3 Closures** ⭐
+- [x] **2.3 Closures** ⭐ — done (`src/02-functions/03-closures/`)
   - What a closure is, mechanically (the stack/heap picture from 1.1)
   - Counters and private state without classes
   - The classic `var`-in-a-loop trap, and why `let` fixes it
@@ -253,4 +253,4 @@ is solid.
 
 ## Progress
 
-Arc 0, Arc 1, 2.1 and 2.2 complete. Next up: **2.3 Closures**.
+Arc 0, Arc 1, 2.1–2.3 complete. Next up: **2.4 `this`**.

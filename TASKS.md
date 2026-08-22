@@ -110,7 +110,7 @@ tidiness. Two deliberate, non-standard choices:
   it.*
   *TS: generics introduced here — a function whose type depends on its input.*
 
-- [ ] **2.4 `this`**
+- [x] **2.4 `this`** — done (`src/02-functions/04-this/`)
   - `this` is determined by the **call site**, not the definition
   - The four rules: default, implicit, explicit, `new`
   - Losing `this` by extracting a method — the bug you'll hit in real code
@@ -253,4 +253,4 @@ is solid.
 
 ## Progress
 
-Arc 0, Arc 1, 2.1–2.3 complete. Next up: **2.4 `this`**.
+Arc 0, Arc 1, 2.1–2.4 complete. Next up: **2.5 Prototypes and classes**.

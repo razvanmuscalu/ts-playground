@@ -93,7 +93,7 @@ tidiness. Two deliberate, non-standard choices:
   - Default, rest, and the shape of a call
   *TS: typing function parameters and return values, function type aliases.*
 
-- [ ] **2.2 Scope, hoisting, TDZ**
+- [x] **2.2 Scope, hoisting, TDZ** — done (`src/02-functions/02-scope-hoisting/`)
   - Block vs function scope
   - `var` vs `let` vs `const`, and what hoisting actually does
   - The temporal dead zone
@@ -253,4 +253,4 @@ is solid.
 
 ## Progress
 
-Arc 0, Arc 1 and 2.1 complete. Next up: **2.2 Scope, hoisting, TDZ**.
+Arc 0, Arc 1, 2.1 and 2.2 complete. Next up: **2.3 Closures**.

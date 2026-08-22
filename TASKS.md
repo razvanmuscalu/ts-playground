@@ -118,7 +118,7 @@ tidiness. Two deliberate, non-standard choices:
   - `call` / `apply` / `bind`
   *TS: typing `this`, and the `this` parameter.*
 
-- [ ] **2.5 Prototypes and classes** *(practical depth only)*
+- [x] **2.5 Prototypes and classes** *(practical depth only)* — done (`src/02-functions/05-classes/`)
   - The prototype chain, briefly — enough to read library code
   - `class` as sugar over it
   - `#private` fields, getters/setters, `static`
@@ -253,4 +253,4 @@ is solid.
 
 ## Progress
 
-Arc 0, Arc 1, 2.1–2.4 complete. Next up: **2.5 Prototypes and classes**.
+Arc 0, Arc 1, Arc 2 complete. Next up: **3.1 Array methods**.

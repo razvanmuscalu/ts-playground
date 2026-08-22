@@ -86,7 +86,7 @@ tidiness. Two deliberate, non-standard choices:
 
 ## Arc 2 — Functions: the real prerequisite for async
 
-- [ ] **2.1 Functions as values**
+- [x] **2.1 Functions as values** — done (`src/02-functions/01-functions-as-values/`)
   - Declaration vs expression vs arrow — three things, not one
   - Passing functions as arguments (callbacks)
   - Returning functions
@@ -253,4 +253,4 @@ is solid.
 
 ## Progress
 
-Arc 0 and Arc 1 complete. Next up: **2.1 Functions as values**.
+Arc 0, Arc 1 and 2.1 complete. Next up: **2.2 Scope, hoisting, TDZ**.

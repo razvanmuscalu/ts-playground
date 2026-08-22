@@ -132,7 +132,7 @@ tidiness. Two deliberate, non-standard choices:
 
 ## Arc 3 — Iteration and failure
 
-- [ ] **3.1 Array methods**
+- [x] **3.1 Array methods** — done (`src/03-iteration/01-array-methods/`)
   - `map` / `filter` / `reduce` — and when `reduce` is the wrong tool
   - `find` / `some` / `every` / `flatMap` / `includes`
   - `sort` mutates, and the comparator gotcha
@@ -140,7 +140,7 @@ tidiness. Two deliberate, non-standard choices:
   *Direct application of 2.1 and 2.3.*
   *TS: how inference flows through a chain; `readonly` arrays and tuples.*
 
-- [ ] **3.2 Iteration protocols**
+- [x] **3.2 Iteration protocols** — done (`src/03-iteration/02-iteration-protocols/`)
   - `for...of` vs `for...in` vs `forEach` — three different things
   - The iterable and iterator protocols
   - Writing a custom iterable
@@ -253,4 +253,4 @@ is solid.
 
 ## Progress
 
-Arc 0, Arc 1, Arc 2 complete. Next up: **3.1 Array methods**.
+Arc 0, Arc 1, Arc 2 complete; 3.1 and 3.2 done. Next up: **3.3 Generators**.

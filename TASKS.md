@@ -147,7 +147,7 @@ tidiness. Two deliberate, non-standard choices:
   - `Map`, `Set`, and when to reach for them over objects/arrays
   *`for await...of` in Arc 4 is just this plus promises.*
 
-- [ ] **3.3 Generators**
+- [x] **3.3 Generators** — done (`src/03-iteration/03-generators/`)
   - `function*`, `yield`, and pausable functions
   - Two-way communication: passing values back into `yield`
   - Infinite and lazy sequences
@@ -253,4 +253,4 @@ is solid.
 
 ## Progress
 
-Arc 0, Arc 1, Arc 2 complete; 3.1 and 3.2 done. Next up: **3.3 Generators**.
+Arc 0, Arc 1, Arc 2 complete; 3.1, 3.2 and 3.3 done. Next up: **3.4 Errors** ⭐.

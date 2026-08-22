@@ -37,6 +37,26 @@ Rationale, in his words: *the deeper I go into syntactic sugar or nitpicks, the
 less I remember the core concepts.* Depth on peripheral detail actively costs
 retention of the central material — so cutting is a feature, not a compromise.
 
+## Modern TS filter
+
+Before writing a section, ask: **does he write this, or only read it?**
+
+- **Write** — lead with it, show it, it's the point of the unit.
+- **Read only** — name it in one line so it isn't mysterious when it turns up in
+  someone else's code, then move on. No section, no example.
+- **Neither** — cut it.
+
+Legacy mechanics are recognition-only by default: `var` semantics, sloppy mode,
+`call`/`apply`, `arguments`, prototype surgery, pre-ESM module patterns.
+Historical "why it's like this" is a clause, not a paragraph.
+
+Some material is **diagnostic** — you need it to recognise a failure, not to
+produce code (the four `this` rules are the type case). That's legitimate, but
+say so explicitly, and keep it after the thing he'll actually type.
+
+His words, after 2.4: *just tell me what i must know for modern TS, rather than
+everything since 1995.*
+
 ## Size budget
 
 This is a hard budget, not a target. Overshooting it is the failure mode this

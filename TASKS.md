@@ -154,7 +154,7 @@ tidiness. Two deliberate, non-standard choices:
   - **Why this matters:** `async`/`await` is a generator plus a scheduler
   *Optional in principle, but it's what makes `await` stop being magic.*
 
-- [ ] **3.4 Errors** ⭐
+- [x] **3.4 Errors** ⭐ — done (`src/03-iteration/04-errors/`)
   - `throw` / `try` / `catch` / `finally`, and what `finally` guarantees
   - The `Error` object: `message`, `stack`, `cause`
   - Custom error classes (uses 2.5)
@@ -253,4 +253,4 @@ is solid.
 
 ## Progress
 
-Arc 0, Arc 1, Arc 2 complete; 3.1, 3.2 and 3.3 done. Next up: **3.4 Errors** ⭐.
+Arc 0, Arc 1, Arc 2 and Arc 3 complete. Next up: **4.0 Modules, properly**.

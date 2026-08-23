@@ -201,7 +201,7 @@ tidiness. Two deliberate, non-standard choices:
   *Learned as objects with rules — deliberately without `await`.*
   *TS: `Promise<T>`, and how inference flows through a chain.*
 
-- [ ] **4.4 Combinators**
+- [x] **4.4 Combinators** — done (`src/04-async/04-combinators/`)
   - `Promise.all` — and its fail-fast behaviour
   - `Promise.allSettled` — when partial failure is acceptable
   - `Promise.race` — timeouts
@@ -253,4 +253,4 @@ is solid.
 
 ## Progress
 
-Arc 0, Arc 1, Arc 2 and Arc 3 complete, plus 4.0, 4.1, 4.2 and 4.3. Next up: **4.4 Combinators**.
+Arc 0, Arc 1, Arc 2 and Arc 3 complete, plus 4.0 through 4.4. Next up: **4.5 `async`/`await`** ⭐.

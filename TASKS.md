@@ -220,7 +220,7 @@ tidiness. Two deliberate, non-standard choices:
   *Introduced only once 4.3 is solid. It's sugar, and it should feel like sugar.*
   *TS: `Awaited<T>`, typing async functions, why `catch` is still `unknown`.*
 
-- [ ] **4.6 Async in the real world**
+- [x] **4.6 Async in the real world** — done (`src/04-async/06-real-world/`)
   - Cancellation with `AbortController`
   - Timeouts that actually stop work
   - Retry with exponential backoff
@@ -253,5 +253,5 @@ is solid.
 
 ## Progress
 
-Arc 0, Arc 1, Arc 2 and Arc 3 complete, plus 4.0 through 4.5. Next up:
-**4.6 Async in the real world**.
+Arcs 0-4 complete. Next up: **Arc 5 — TypeScript's own territory**, starting
+with **5.1 Narrowing** (optional).

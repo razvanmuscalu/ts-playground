@@ -191,7 +191,7 @@ tidiness. Two deliberate, non-standard choices:
   - Errors that `try/catch` cannot catch
   *Short stop. Exists to motivate why promises were invented.*
 
-- [ ] **4.3 Promises** ⭐
+- [x] **4.3 Promises** ⭐ — done (`src/04-async/03-promises/`)
   - A promise is a state machine: pending → fulfilled / rejected, once
   - `.then` / `.catch` / `.finally`
   - Chaining vs nesting; what returning a value vs a promise does
@@ -253,4 +253,4 @@ is solid.
 
 ## Progress
 
-Arc 0, Arc 1, Arc 2 and Arc 3 complete, plus 4.0, 4.1 and 4.2. Next up: **4.3 Promises**.
+Arc 0, Arc 1, Arc 2 and Arc 3 complete, plus 4.0, 4.1, 4.2 and 4.3. Next up: **4.4 Combinators**.

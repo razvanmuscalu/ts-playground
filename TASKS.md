@@ -209,7 +209,7 @@ tidiness. Two deliberate, non-standard choices:
   - Building `Promise.all` from scratch, to see there's no magic
   *TS: how `Promise.all` types a heterogeneous tuple.*
 
-- [ ] **4.5 `async` / `await`** ⭐
+- [x] **4.5 `async` / `await`** ⭐ — done (`src/04-async/05-async-await/`)
   - What `await` actually does (callback to 3.3)
   - An `async` function always returns a promise
   - `try`/`catch` around `await`
@@ -253,4 +253,5 @@ is solid.
 
 ## Progress
 
-Arc 0, Arc 1, Arc 2 and Arc 3 complete, plus 4.0 through 4.4. Next up: **4.5 `async`/`await`** ⭐.
+Arc 0, Arc 1, Arc 2 and Arc 3 complete, plus 4.0 through 4.5. Next up:
+**4.6 Async in the real world**.

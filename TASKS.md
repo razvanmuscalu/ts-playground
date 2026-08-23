@@ -184,7 +184,7 @@ tidiness. Two deliberate, non-standard choices:
   *Taught **before** promises, so promises arrive as an explanation rather than
   magic.*
 
-- [ ] **4.2 Callbacks**
+- [x] **4.2 Callbacks** — done (`src/04-async/02-callbacks/`)
   - Node's error-first convention
   - Nesting, a.k.a. callback hell
   - Inversion of control: you handed someone else your function
@@ -253,4 +253,4 @@ is solid.
 
 ## Progress
 
-Arc 0, Arc 1, Arc 2 and Arc 3 complete, plus 4.0 and 4.1. Next up: **4.2 Callbacks**.
+Arc 0, Arc 1, Arc 2 and Arc 3 complete, plus 4.0, 4.1 and 4.2. Next up: **4.3 Promises**.

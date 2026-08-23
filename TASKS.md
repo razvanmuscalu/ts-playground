@@ -175,7 +175,7 @@ tidiness. Two deliberate, non-standard choices:
   *TS: module resolution, `import type`, why `.js` extensions show up in ESM
   TypeScript.*
 
-- [ ] **4.1 The event loop** ⭐
+- [x] **4.1 The event loop** ⭐ — done (`src/04-async/01-event-loop/`)
   - Call stack → task queue → microtask queue
   - `setTimeout(fn, 0)` does not mean "now"
   - Microtasks starve macrotasks — demonstrated
@@ -253,4 +253,4 @@ is solid.
 
 ## Progress
 
-Arc 0, Arc 1, Arc 2 and Arc 3 complete, plus 4.0. Next up: **4.1 The event loop** ⭐.
+Arc 0, Arc 1, Arc 2 and Arc 3 complete, plus 4.0 and 4.1. Next up: **4.2 Callbacks**.

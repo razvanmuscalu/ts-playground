@@ -167,7 +167,7 @@ tidiness. Two deliberate, non-standard choices:
 
 ## Arc 4 — Async: the destination
 
-- [ ] **4.0 Modules, properly**
+- [x] **4.0 Modules, properly** — done (`src/04-async/00-modules/`)
   - ESM vs CommonJS, and why the split still hurts
   - Named vs default exports; circular imports
   - Side effects at import time
@@ -253,4 +253,4 @@ is solid.
 
 ## Progress
 
-Arc 0, Arc 1, Arc 2 and Arc 3 complete. Next up: **4.0 Modules, properly**.
+Arc 0, Arc 1, Arc 2 and Arc 3 complete, plus 4.0. Next up: **4.1 The event loop** ⭐.
